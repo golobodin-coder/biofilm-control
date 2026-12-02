@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Current Approaches to the Control of Foodborne Bacterial Biofilms</title>
+<meta name="description" content="A working map of the strategies used today to control foodborne bacterial biofilms — chemistry, enzymes, phages, cold plasma and surface engineering — with a curated, citation-verified reading list.">
+<meta name="theme-color" content="#06090c">
+<meta name="color-scheme" content="dark">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Top of page">
+    <svg viewBox="0 0 32 32" aria-hidden="true" class="brand-mark">
+      <circle cx="10" cy="11" r="3.2"/>
+      <circle cx="21" cy="9" r="2.2"/>
+      <circle cx="21.5" cy="20" r="3.6"/>
+      <circle cx="10.5" cy="21.5" r="2.1"/>
+      <circle cx="16" cy="15.5" r="1.5"/>
+    </svg>
+    <span>Biofilm&nbsp;Control</span>
+  </a>
+  <nav class="nav-links" aria-label="Sections">
+    <a href="#problem">Why it matters</a>
+    <a href="#formation">How they form</a>
+    <a href="#toolbox">Toolbox</a>
+    <a href="#pair">Top pair</a>
+    <a href="#library">Library</a>
+    <a href="#gaps">Gaps</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <p class="eyebrow reveal">
+        <span class="dot"></span>Food safety &middot; State of the art
+      </p>
+      <h1 class="reveal">
+        Current Approaches to the Control of
+        <em>Foodborne Bacterial Biofilms</em>
+      </h1>
+      <p class="lede reveal">
+        Biofilms are the dominant mode of microbial life on food-contact surfaces — and the
+        reason a sanitised plant is not always a clean one. This is a working map of the
+        strategies in use today, from oxidising chemistry and matrix-degrading enzymes to
+        bacteriophages, cold plasma and anti-adhesive surface engineering.
+      </p>
+
+      <div class="hero-actions reveal">
+        <a class="btn btn-primary" href="#pair">Read the top pair</a>
+        <a class="btn btn-ghost" href="#toolbox">Explore the toolbox</a>
+      </div>
+
+      <dl class="stats reveal">
+        <div class="stat">
+          <dt>10–1000×</dt>
+          <dd>more disinfectant-tolerant than planktonic cells (commonly reported range)</dd>
+        </div>
+        <div class="stat">
+          <dt>up to 90%</dt>
+          <dd>of biofilm dry mass is extracellular matrix</dd>
+        </div>
+        <div class="stat">
+          <dt>5 stages</dt>
+          <dd>from reversible attachment to dispersal</dd>
+        </div>
+        <div class="stat">
+          <dt>6 families</dt>
+          <dd>of control strategy in current use</dd>
+        </div>
+      </dl>
+    </div>
+    <div class="scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <svg viewBox="0 0 24 24"><path d="M12 5v14M5.5 12.5 12 19l6.5-6.5"/></svg>
+    </div>
+  </section>
+
+  <!-- ============ WHY IT MATTERS ============ -->
+  <section class="section" id="problem">
+    <div class="wrap">
+      <p class="label reveal">01 — The problem</p>
+      <h2 class="reveal">A surface that has been sanitised is not a surface that is clean</h2>
+      <p class="section-lede reveal">
+        Once bacteria commit to a surface they stop behaving like individuals. They build a
+        hydrated matrix around themselves, divide their labour, slow their metabolism and become
+        dramatically harder to kill. Every control strategy below is, in some way, an answer to
+        one of these four consequences.
+      </p>
+
+      <div class="grid grid-2">
+        <article class="card reveal">
+          <h3>Tolerance, not resistance</h3>
+          <p>
+            Biofilm cells are frequently reported as 10 to 1000 times more tolerant to
+            disinfectants than free-living cells. The matrix slows diffusion, inner cells grow
+            slowly and express a different physiology, and persister subpopulations survive
+            otherwise lethal doses — then regrow.
+          </p>
+        </article>
+        <article class="card reveal">
+          <h3>Persistence in niches</h3>
+          <p>
+            <i>Listeria monocytogenes</i>, <i>Salmonella</i> and <i>Pseudomonas</i> establish in
+            drains, gaskets, conveyor belts, weld seams and cracked seals. From there they re-seed
+            product lines for months, surviving every routine cleaning cycle in the room.
+          </p>
+        </article>
+        <article class="card reveal">
+          <h3>Soil consumes the sanitiser</h3>
+          <p>
+            Residual fat, protein and carbohydrate react with oxidising agents before they ever
+            reach a cell. This is why cleaning must always precede disinfection: sanitiser applied
+            over soil is sanitiser wasted, and the surviving biofilm is the one that matters.
+          </p>
+        </article>
+        <article class="card reveal">
+          <h3>Mixed species behave differently</h3>
+          <p>
+            Industrial biofilms are consortia. Dual-species communities of <i>S.&nbsp;aureus</i>
+            and <i>P.&nbsp;fluorescens</i> have been shown to resist disinfectants more strongly
+            than either organism alone — synergies that single-species laboratory tests miss
+            entirely.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FORMATION ============ -->
+  <section class="section" id="formation">
+    <div class="wrap">
+      <p class="label reveal">02 — Life cycle</p>
+      <h2 class="reveal">Five stages, five different vulnerabilities</h2>
+      <p class="section-lede reveal">
+        The single most useful idea in this field: an agent that fails at one stage may work
+        brilliantly at another. Control is about matching the intervention to the stage.
+      </p>
+
+      <ol class="timeline">
+        <li class="timeline-item reveal">
+          <span class="timeline-num">01</span>
+          <div class="timeline-body">
+            <h3>Reversible attachment</h3>
+            <p>Planktonic cells approach the surface. Flagellar motility, pili and cell-surface
+              hydrophobicity overcome electrostatic repulsion. Cells are still removable by
+              ordinary cleaning.</p>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <span class="timeline-num">02</span>
+          <div class="timeline-body">
+            <h3>Irreversible adhesion</h3>
+            <p>Adhesins anchor the cell and the first matrix polymers appear. Gentle rinsing no
+              longer removes the population.</p>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <span class="timeline-num">03</span>
+          <div class="timeline-body">
+            <h3>Microcolonies and signalling</h3>
+            <p>Attached cells proliferate into clusters and begin quorum-sensing. Chemical
+              communication now coordinates group behaviour — a target in its own right.</p>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <span class="timeline-num">04</span>
+          <div class="timeline-body">
+            <h3>Maturation</h3>
+            <p>A stratified matrix of exopolysaccharides, proteins, extracellular DNA and lipids
+              builds up, structured by oxygen and nutrient gradients. Sanitiser tolerance peaks
+              here.</p>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <span class="timeline-num">05</span>
+          <div class="timeline-body">
+            <h3>Dispersal</h3>
+            <p>Cells, enzymes and matrix fragments are released to colonise new surfaces. This is
+              the mechanism behind recontamination waves that appear to come from nowhere.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ TOOLBOX ============ -->
+  <section class="section" id="toolbox">
+    <div class="wrap">
+      <p class="label reveal">03 — The toolbox</p>
+      <h2 class="reveal">Six families of control strategy</h2>
+      <p class="section-lede reveal">
+        Conventional chemistry still does most of the work in real plants. Everything else on this
+        page exists because conventional chemistry has limits: it is neutralised by soil, it
+        struggles inside a mature matrix, and aggressive oxidisers sit awkwardly beside a
+        clean-label brief.
+      </p>
+
+      <div class="grid grid-3 toolbox">
+
+        <article class="tool reveal" data-family="Chemical">
+          <p class="tool-family">Chemical</p>
+          <h3>Oxidising sanitisers</h3>
+          <p class="tool-how">Hypochlorite, peracetic acid, chlorine dioxide, hydrogen peroxide. Broad-spectrum, cheap, fast — the backbone of plant hygiene.</p>
+          <p class="tool-limit"><b>Limit</b> Neutralised by organic soil; limited matrix penetration; corrosive to some materials; disinfection by-products.</p>
+        </article>
+
+        <article class="tool reveal" data-family="Chemical">
+          <p class="tool-family">Chemical</p>
+          <h3>Organic acids</h3>
+          <p class="tool-how">Lactic, acetic and citric acid with GRAS status. Widely used on carcasses and produce; also interferes with matrix integrity at low pH.</p>
+          <p class="tool-limit"><b>Limit</b> Sensory and corrosion effects at working concentrations; uneven efficacy against Gram-negatives.</p>
+        </article>
+
+        <article class="tool reveal" data-family="Chemical">
+          <p class="tool-family">Chemical &middot; natural</p>
+          <h3>Essential oils &amp; plant actives</h3>
+          <p class="tool-how">Thymol, carvacrol, cinnamaldehyde, eugenol. Disrupt membranes and interfere with quorum sensing; nanoemulsification solves the solubility problem.</p>
+          <p class="tool-limit"><b>Limit</b> Strong organoleptic impact, high working costs, variable composition between batches.</p>
+        </article>
+
+        <article class="tool reveal" data-family="Enzymatic">
+          <p class="tool-family">Enzymatic</p>
+          <h3>Matrix-degrading enzymes</h3>
+          <p class="tool-how">DNase, proteases, polysaccharidases, alginate lyase and dispersin&nbsp;B attack the matrix itself rather than the cell — opening it up for a sanitiser.</p>
+          <p class="tool-limit"><b>Limit</b> Matrix composition varies by species and growth stage, so enzyme cocktails must be matched to the target.</p>
+        </article>
+
+        <article class="tool reveal" data-family="Enzymatic">
+          <p class="tool-family">Biological</p>
+          <h3>Bacteriocins &amp; antimicrobial peptides</h3>
+          <p class="tool-how">Nisin, pediocin and engineered peptides permeabilise membranes; effective when immobilised onto packaging or contact surfaces.</p>
+          <p class="tool-limit"><b>Limit</b> Narrow spectra, protease sensitivity, regulatory limits on permitted use.</p>
+        </article>
+
+        <article class="tool reveal" data-family="Biological">
+          <p class="tool-family">Biological</p>
+          <h3>Bacteriophages &amp; phage depolymerases</h3>
+          <p class="tool-how">Phages lyse host cells; their depolymerases degrade the EPS matrix enzymatically. Active against <i>STEC</i> and <i>Listeria</i> on contact surfaces.</p>
+          <p class="tool-limit"><b>Limit</b> Host specificity, resistance emergence, stability and shelf life under plant conditions.</p>
+        </article>
+
+        <article class="tool reveal" data-family="Biological">
+          <p class="tool-family">Biological</p>
+          <h3>Competitive-exclusion probiotics</h3>
+          <p class="tool-how">Lactic acid bacteria and <i>Bacillus</i> strains colonise surfaces first and out-compete pathogens for nutrients and attachment sites.</p>
+          <p class="tool-limit"><b>Limit</b> Requires a resident-microbiota mindset; hard to validate and to square with full sanitisation cycles.</p>
+        </article>
+
+        <article class="tool reveal" data-family="Biological">
+          <p class="tool-family">Biological</p>
+          <h3>Predatory bacteria</h3>
+          <p class="tool-how"><i>Bdellovibrio bacteriovorus</i> invades and consumes Gram-negative cells and is being explored as a biofilm-eradication agent in food settings.</p>
+          <p class="tool-limit"><b>Limit</b> Gram-positive biofilms are out of reach; still largely at research scale.</p>
+        </article>
+
+        <article class="tool reveal" data-family="Biological">
+          <p class="tool-family">Biological</p>
+          <h3>Quorum-sensing interference</h3>
+          <p class="tool-how">Furanones, and quorum-quenching lactonases or acylases, silence the signalling that coordinates matrix production and dispersal.</p>
+          <p class="tool-limit"><b>Limit</b> Does not kill — it attenuates. Best used as an adjuvant before a killing step.</p>
+        </article>
+
+        <article class="tool reveal" data-family="Physical">
+          <p class="tool-family">Physical</p>
+          <h3>Ultrasound and sonochemistry</h3>
+          <p class="tool-how">Cavitation bubbles scour surfaces and, in combination with a sanitiser, drive chemistry into crevices that brushing cannot reach.</p>
+          <p class="tool-limit"><b>Limit</b> Energy cost and scale-up; efficacy drops sharply with distance from the transducer.</p>
+        </article>
+
+        <article class="tool reveal tool-featured" data-family="Physical">
+          <p class="tool-family">Physical &middot; the subject of our top pair</p>
+          <h3>Cold plasma &amp; plasma-activated liquids</h3>
+          <p class="tool-how">Reactive oxygen and nitrogen species generated in a liquid or mist inactivate biofilm cells and degrade matrix components on food and food-contact surfaces.</p>
+          <p class="tool-limit"><b>Limit</b> Exact inactivation chemistry still unresolved; scale-up and hurdle combination remain the open problems.</p>
+        </article>
+
+        <article class="tool reveal" data-family="Physical">
+          <p class="tool-family">Physical</p>
+          <h3>UV-C and pulsed light</h3>
+          <p class="tool-how">Short-wavelength light damages nucleic acids. 222&nbsp;nm far-UV is being combined with cold plasma to sterilise contact surfaces.</p>
+          <p class="tool-limit"><b>Limit</b> Line-of-sight only; shadowing inside a matrix is decisive.</p>
+        </article>
+
+        <article class="tool reveal" data-family="Physical">
+          <p class="tool-family">Physical</p>
+          <h3>Pressure, fields and dense CO&#8322;</h3>
+          <p class="tool-how">High hydrostatic pressure, pulsed electric fields and supercritical CO&#8322; disrupt cells and matrix without heat — useful where heat damages the product.</p>
+          <p class="tool-limit"><b>Limit</b> Capital intensity; batch rather than continuous; matrix protection effects on attached cells.</p>
+        </article>
+
+        <article class="tool reveal" data-family="Engineering">
+          <p class="tool-family">Engineering</p>
+          <h3>Anti-adhesive surface design</h3>
+          <p class="tool-how">Superhydrophobic, zwitterionic and PEGylated coatings, nanopatterning, and immobilised enzymes or peptides that make attachment thermodynamically unattractive.</p>
+          <p class="tool-limit"><b>Limit</b> Durability under abrasion and CIP cycles; food-contact approval; cost per square metre.</p>
+        </article>
+
+        <article class="tool reveal" data-family="Engineering">
+          <p class="tool-family">Engineering</p>
+          <h3>Hygienic design &amp; CIP optimisation</h3>
+          <p class="tool-how">Eliminating dead legs, crevices and rough welds; validating flow, temperature, time and concentration in clean-in-place circuits. Still the highest-leverage intervention available.</p>
+          <p class="tool-limit"><b>Limit</b> Capital retrofit cost; benefit is invisible when it works, so it loses budget arguments.</p>
+        </article>
+
+        <article class="tool reveal" data-family="Detection">
+          <p class="tool-family">Detection</p>
+          <h3>In-situ detection &amp; monitoring</h3>
+          <p class="tool-how">EPS marker identification, spectroscopy, biosensors and swab-based quantification — the missing feedback loop that would let plants verify cleaning actually worked.</p>
+          <p class="tool-limit"><b>Limit</b> No agreed standard method; EPS markers are still being defined.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TOP PAIR ============ -->
+  <section class="section section-pair" id="pair">
+    <div class="wrap">
+      <p class="label reveal">04 — The top pair</p>
+      <h2 class="reveal">Two reviews that, read together, cover the field</h2>
+      <p class="section-lede reveal">
+        Chosen for complementary coverage rather than citation count alone: the first maps the
+        whole problem and the full breadth of countermeasures; the second takes one emerging
+        physical technology and goes all the way down to the chemistry. Both are 2023–2024, both
+        in high-impact venues, both verifiable through Crossref.
+      </p>
+
+      <div class="pair">
+
+        <article class="paper paper-a reveal">
+          <div class="paper-top">
+            <span class="badge">Review</span>
+            <span class="badge badge-ghost">Breadth</span>
+          </div>
+          <h3 class="paper-title">Biofilm formation in food industries: Challenges and control strategies for food safety</h3>
+          <p class="paper-authors">Elafify, M., Liao, X., Feng, J., Ahn, J., &amp; Ding, T.</p>
+          <p class="paper-cite"><i>Food Research International</i> <b>190</b> (2024) 114650</p>
+          <p class="paper-why">
+            The problem-and-toolbox page of the pair. It explains how biofilms form on food
+            matrices and processing equipment, why the EPS matrix confers tolerance to detergents
+            and disinfectants, and then works systematically through the countermeasures —
+            ultrasound, ultraviolet, cold plasma, magnetic nanoparticles, vitamins, D-amino acids,
+            enzymes and antimicrobial peptides.
+          </p>
+          <p class="paper-insight">
+            Its organising argument, and the most useful thing to take from it: aim agents at
+            specific biofilm <em>stages</em> — initial adherence, quorum-sensing signalling, cell
+            communication — instead of only at killing planktonic cells.
+          </p>
+          <a class="doi" href="https://doi.org/10.1016/j.foodres.2024.114650" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+            10.1016/j.foodres.2024.114650
+          </a>
+        </article>
+
+        <div class="pair-join reveal" aria-hidden="true">
+          <span></span>
+          <em>+</em>
+          <span></span>
+        </div>
+
+        <article class="paper paper-b reveal">
+          <div class="paper-top">
+            <span class="badge">Comprehensive review</span>
+            <span class="badge badge-open">Open access</span>
+          </div>
+          <h3 class="paper-title">Plasma-activated liquids for mitigating biofilms on food and food contact surfaces</h3>
+          <p class="paper-authors">Zhao, Y., Bhavya, M. L., Patange, A., Sun, D.-W., &amp; Tiwari, B. K.</p>
+          <p class="paper-cite"><i>Comprehensive Reviews in Food Science and Food Safety</i> <b>22</b>(3) (2023) 1654–1685</p>
+          <p class="paper-why">
+            The depth page. It treats plasma-activated water and mist as an emerging alternative to
+            conventional disinfection, and sets out how the reactive species generated in the
+            liquid — short- and long-lived, together with pH and oxidation–reduction potential —
+            plus the plasma process parameters determine what happens to a biofilm.
+          </p>
+          <p class="paper-insight">
+            It is honest about what is unresolved: the precise inactivation mechanism is still not
+            established, and the authors argue that combining plasma-activated liquids with other
+            technologies — hurdle approaches — is the most promising route to industrial use.
+          </p>
+          <a class="doi" href="https://doi.org/10.1111/1541-4337.13126" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>
+            10.1111/1541-4337.13126
+          </a>
+        </article>
+
+      </div>
+
+      <div class="pair-note reveal">
+        <h3>Why these two and not two of the same kind</h3>
+        <p>
+          Breadth plus depth, without redundancy. Elafify surveys the entire field and ends on
+          "further studies needed"; Zhao does not re-survey it, and ends on scale-up and hurdle
+          combination. Both are framed around the same surfaces — food and food-contact material —
+          and the same organisms — <i>Listeria</i>, <i>Salmonella</i>, <i>E.&nbsp;coli</i>,
+          <i>S.&nbsp;aureus</i> — and multi-species consortia, so claims can be cross-read without a
+          mismatch of context. Read in that order they form a natural narrative: problem, toolbox,
+          one technology in depth, then the implementation gap.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LIBRARY ============ -->
+  <section class="section" id="library">
+    <div class="wrap">
+      <p class="label reveal">05 — Reading list</p>
+      <h2 class="reveal">The wider library</h2>
+      <p class="section-lede reveal">
+        Seventeen further papers, 2023–2026, all verified against Crossref and Europe PMC records.
+        Filter by what you need.
+      </p>
+
+      <div class="filters reveal" role="group" aria-label="Filter reading list">
+        <button class="chip is-active" data-filter="all">All</button>
+        <button class="chip" data-filter="review">Reviews</button>
+        <button class="chip" data-filter="primary">Primary studies</button>
+        <button class="chip" data-filter="chemical">Chemical</button>
+        <button class="chip" data-filter="enzymatic">Enzymatic</button>
+        <button class="chip" data-filter="biological">Biological</button>
+        <button class="chip" data-filter="physical">Physical</button>
+        <button class="chip" data-filter="detection">Detection</button>
+        <button class="chip" data-filter="industry">Industry</button>
+      </div>
+
+      <p class="filter-count" id="filterCount" aria-live="polite"></p>
+
+      <div class="library">
+
+        <article class="ref reveal" data-tags="review physical chemical">
+          <p class="ref-journal">Antibiotics &middot; 2025</p>
+          <h3>Recent Advances in Biofilm Control Technologies for the Food Industry</h3>
+          <p class="ref-authors">Dawan, J., Zhang, S., &amp; Ahn, J.</p>
+          <p class="ref-meta"><i>Antibiotics</i> <b>14</b>(3), 254</p>
+          <a class="ref-doi" href="https://doi.org/10.3390/antibiotics14030254" target="_blank" rel="noopener noreferrer">10.3390/antibiotics14030254</a>
+        </article>
+
+        <article class="ref reveal" data-tags="review chemical biological">
+          <p class="ref-journal">Molecules &middot; 2023</p>
+          <h3>Biofilm Formation and Control of Foodborne Pathogenic Bacteria</h3>
+          <p class="ref-authors">Liu, X., Yao, H., Zhao, X., &amp; Ge, C.</p>
+          <p class="ref-meta"><i>Molecules</i> <b>28</b>(6), 2432</p>
+          <a class="ref-doi" href="https://doi.org/10.3390/molecules28062432" target="_blank" rel="noopener noreferrer">10.3390/molecules28062432</a>
+        </article>
+
+        <article class="ref reveal" data-tags="review industry biological">
+          <p class="ref-journal">Foods &middot; 2023</p>
+          <h3><i>Listeria monocytogenes</i> Biofilms in Food-Associated Environments: A Persistent Enigma</h3>
+          <p class="ref-authors">Finn, L., Onyeaka, H., &amp; O'Neill, S.</p>
+          <p class="ref-meta"><i>Foods</i> <b>12</b>(18), 3339</p>
+          <a class="ref-doi" href="https://doi.org/10.3390/foods12183339" target="_blank" rel="noopener noreferrer">10.3390/foods12183339</a>
+        </article>
+
+        <article class="ref reveal" data-tags="review industry chemical">
+          <p class="ref-journal">Foods &middot; 2024</p>
+          <h3>Hidden Places for Foodborne Bacterial Pathogens and Novel Approaches to Control Biofilms in the Meat Industry</h3>
+          <p class="ref-authors">Alves, V. F., Tadielo, L. E., Pires, A. C. M. S., Pereira, M. G., Bersot, L. S., &amp; De Martinis, E. C. P.</p>
+          <p class="ref-meta"><i>Foods</i> <b>13</b>(24), 3994</p>
+          <a class="ref-doi" href="https://doi.org/10.3390/foods13243994" target="_blank" rel="noopener noreferrer">10.3390/foods13243994</a>
+        </article>
+
+        <article class="ref reveal" data-tags="review detection industry">
+          <p class="ref-journal">Int. J. Food Microbiology &middot; 2025</p>
+          <h3>Biofilm detection in the food industry: challenges in identifying biofilm EPS markers and analytical techniques with insights for <i>Listeria monocytogenes</i></h3>
+          <p class="ref-authors">Tuytschaever, T., Raes, K., &amp; Sampers, I.</p>
+          <p class="ref-meta"><i>International Journal of Food Microbiology</i> <b>432</b>, 111091</p>
+          <a class="ref-doi" href="https://doi.org/10.1016/j.ijfoodmicro.2025.111091" target="_blank" rel="noopener noreferrer">10.1016/j.ijfoodmicro.2025.111091</a>
+        </article>
+
+        <article class="ref reveal" data-tags="review industry chemical">
+          <p class="ref-journal">Crit. Rev. Food Sci. Nutr. &middot; 2025</p>
+          <h3>Biofilm–microplastic interactions in food safety: mechanisms, risks, and control strategies</h3>
+          <p class="ref-authors">Rahman, M. A., Akter, S., Ashrafudoulla, M., Chowdhury, M. A. H., Yoon, H. J., &amp; Ha, S.-D.</p>
+          <p class="ref-meta"><i>Critical Reviews in Food Science and Nutrition</i> <b>65</b>(34), 9092–9110</p>
+          <a class="ref-doi" href="https://doi.org/10.1080/10408398.2025.2517825" target="_blank" rel="noopener noreferrer">10.1080/10408398.2025.2517825</a>
+        </article>
+
+        <article class="ref reveal" data-tags="review biological">
+          <p class="ref-journal">Antibiotics &middot; 2023</p>
+          <h3>Use of Probiotics to Control Biofilm Formation in Food Industries</h3>
+          <p class="ref-authors">Tomé, A. R., Carvalho, F. M., Teixeira-Santos, R., Burmølle, M., Mergulhão, F. J. M., &amp; Gomes, L. C.</p>
+          <p class="ref-meta"><i>Antibiotics</i> <b>12</b>(4), 754</p>
+          <a class="ref-doi" href="https://doi.org/10.3390/antibiotics12040754" target="_blank" rel="noopener noreferrer">10.3390/antibiotics12040754</a>
+        </article>
+
+        <article class="ref reveal" data-tags="review biological">
+          <p class="ref-journal">Food Bioscience &middot; 2023</p>
+          <h3>Recent advances of bacteriophage-derived strategies for biofilm control in the food industry</h3>
+          <p class="ref-authors">Wang, D., Zhao, X., &amp; Wang, H.</p>
+          <p class="ref-meta"><i>Food Bioscience</i> <b>54</b>, 102819</p>
+          <a class="ref-doi" href="https://doi.org/10.1016/j.fbio.2023.102819" target="_blank" rel="noopener noreferrer">10.1016/j.fbio.2023.102819</a>
+        </article>
+
+        <article class="ref reveal" data-tags="review enzymatic">
+          <p class="ref-journal">Food Sci. Biotechnol. &middot; 2023</p>
+          <h3>Extracellular matrix-degrading enzymes as a biofilm control strategy for food-related microorganisms</h3>
+          <p class="ref-authors">Kim, J.-S., Lim, M.-C., Kim, S.-M., &amp; Lee, J.-Y.</p>
+          <p class="ref-meta"><i>Food Science and Biotechnology</i> <b>32</b>(12), 1745–1761</p>
+          <a class="ref-doi" href="https://doi.org/10.1007/s10068-023-01373-3" target="_blank" rel="noopener noreferrer">10.1007/s10068-023-01373-3</a>
+        </article>
+
+        <article class="ref reveal" data-tags="review biological">
+          <p class="ref-journal">Food Sci. Biotechnol. &middot; 2023</p>
+          <h3>Predatory bacteria as potential biofilm control and eradication agents in the food industry</h3>
+          <p class="ref-authors">Mun, W., Choi, S. Y., Upatissa, S., &amp; Mitchell, R. J.</p>
+          <p class="ref-meta"><i>Food Science and Biotechnology</i> <b>32</b>(12), 1729–1743</p>
+          <a class="ref-doi" href="https://doi.org/10.1007/s10068-023-01310-4" target="_blank" rel="noopener noreferrer">10.1007/s10068-023-01310-4</a>
+        </article>
+
+        <article class="ref reveal" data-tags="review physical">
+          <p class="ref-journal">J. Food Protection &middot; 2025</p>
+          <h3>A Review of Non-thermal Interventions in Food Processing Technologies</h3>
+          <p class="ref-authors">White, S., Jackson-Davis, A., Gordon, K., Morris, K., Dudley, A., Abdallah-Ruiz, A., Allgaier, K., Sharpe, K., Yenduri, A. K., Green, K., &amp; Santos, F.</p>
+          <p class="ref-meta"><i>Journal of Food Protection</i> <b>88</b>(6), 100508</p>
+          <a class="ref-doi" href="https://doi.org/10.1016/j.jfp.2025.100508" target="_blank" rel="noopener noreferrer">10.1016/j.jfp.2025.100508</a>
+        </article>
+
+        <article class="ref reveal" data-tags="review physical industry">
+          <p class="ref-journal">J. Food Protection &middot; 2026</p>
+          <h3>Biofilm Properties and Their Implications for Cleaning Processes in the Food Industry — A Review</h3>
+          <p class="ref-authors">Bachlechner, C., Zand, E., Eisenrauch, V., Mauermann, M., Jäger, H., &amp; Schottroff, F.</p>
+          <p class="ref-meta"><i>Journal of Food Protection</i> <b>89</b>(2), 100695</p>
+          <a class="ref-doi" href="https://doi.org/10.1016/j.jfp.2025.100695" target="_blank" rel="noopener noreferrer">10.1016/j.jfp.2025.100695</a>
+        </article>
+
+        <article class="ref reveal" data-tags="primary physical">
+          <p class="ref-journal">Foods &middot; 2024</p>
+          <h3>Sublethal Damage Caused by Cold Plasma on <i>Bacillus cereus</i> Cells: Impact on Cell Viability and Biofilm-Forming Capacity</h3>
+          <p class="ref-authors">Eced-Rodríguez, L., Beyrer, M., Rodrigo, D., Rivas, A., Esteve, C., &amp; Pina-Pérez, M. C.</p>
+          <p class="ref-meta"><i>Foods</i> <b>13</b>(20), 3251</p>
+          <a class="ref-doi" href="https://doi.org/10.3390/foods13203251" target="_blank" rel="noopener noreferrer">10.3390/foods13203251</a>
+        </article>
+
+        <article class="ref reveal" data-tags="primary physical">
+          <p class="ref-journal">Food Control &middot; 2023</p>
+          <h3>Cold plasma-222 nm UV: A new cold sterilizing method for food contact surfaces</h3>
+          <p class="ref-authors">Sheng, X., Yan, W., Zhao, L., Qian, J., Li, S., Ye, Z., Zhang, J., &amp; Wang, J.</p>
+          <p class="ref-meta"><i>Food Control</i> <b>152</b>, 109870</p>
+          <a class="ref-doi" href="https://doi.org/10.1016/j.foodcont.2023.109870" target="_blank" rel="noopener noreferrer">10.1016/j.foodcont.2023.109870</a>
+        </article>
+
+        <article class="ref reveal" data-tags="primary chemical">
+          <p class="ref-journal">Antibiotics &middot; 2023</p>
+          <h3>Antimicrobial and Antibiofilm Potential of <i>Thymus vulgaris</i> and <i>Cymbopogon flexuosus</i> Essential Oils against Pure and Mixed Cultures of Foodborne Bacteria</h3>
+          <p class="ref-authors">Marques, J. M., Serrano, S., Selmi, H., Cotovio, P. G., &amp; Semedo-Lemsaddek, T.</p>
+          <p class="ref-meta"><i>Antibiotics</i> <b>12</b>(3), 565</p>
+          <a class="ref-doi" href="https://doi.org/10.3390/antibiotics12030565" target="_blank" rel="noopener noreferrer">10.3390/antibiotics12030565</a>
+        </article>
+
+        <article class="ref reveal" data-tags="primary biological">
+          <p class="ref-journal">Foods &middot; 2023</p>
+          <h3>Effectiveness of Bacteriophages against Biofilm-Forming Shiga-Toxigenic <i>Escherichia coli</i> In Vitro and on Food-Contact Surfaces</h3>
+          <p class="ref-authors">Jaroni, D., Litt, P. K., Bule, P., &amp; Rumbaugh, K.</p>
+          <p class="ref-meta"><i>Foods</i> <b>12</b>(14), 2787</p>
+          <a class="ref-doi" href="https://doi.org/10.3390/foods12142787" target="_blank" rel="noopener noreferrer">10.3390/foods12142787</a>
+        </article>
+
+        <article class="ref reveal" data-tags="primary industry chemical">
+          <p class="ref-journal">npj Science of Food &middot; 2025</p>
+          <h3>The dual-species biofilm formed by <i>Staphylococcus aureus</i> and <i>Pseudomonas fluorescens</i> exhibited enhanced resistance to disinfectants</h3>
+          <p class="ref-authors">Yuan, J., Liu, Z., Xie, J., &amp; Yan, J.</p>
+          <p class="ref-meta"><i>npj Science of Food</i> <b>9</b>(1), 220</p>
+          <a class="ref-doi" href="https://doi.org/10.1038/s41538-025-00581-x" target="_blank" rel="noopener noreferrer">10.1038/s41538-025-00581-x</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GAPS ============ -->
+  <section class="section" id="gaps">
+    <div class="wrap">
+      <p class="label reveal">06 — Where it breaks down</p>
+      <h2 class="reveal">The gaps between the literature and the plant floor</h2>
+
+      <div class="grid grid-2">
+        <article class="card card-quiet reveal">
+          <h3>Lab to plant</h3>
+          <p>Most evidence comes from coupon-scale tests under unusually clean conditions. Organic
+            soil load, mixed-species consortia and continuous flow change the answer — often by
+            an order of magnitude.</p>
+        </article>
+        <article class="card card-quiet reveal">
+          <h3>No standard method</h3>
+          <p>There is still no agreed in-situ method for quantifying biofilm, and EPS marker
+            identification remains unresolved — so "cleaning verified" means different things in
+            different plants.</p>
+        </article>
+        <article class="card card-quiet reveal">
+          <h3>Mechanism unresolved</h3>
+          <p>For plasma-activated liquids and several other emerging agents, the precise
+            inactivation chemistry is still being argued over. That makes optimisation empirical
+            and scale-up slow.</p>
+        </article>
+        <article class="card card-quiet reveal">
+          <h3>Regulation and residues</h3>
+          <p>Natural actives bring sensory impact, cost and permitted-use questions. A compound
+            that works in a petri dish and fails a sensory panel or a residue limit is not a
+            control strategy.</p>
+        </article>
+        <article class="card card-quiet reveal">
+          <h3>Single agents rarely suffice</h3>
+          <p>The emerging consensus is hurdle thinking: physical removal first, then a chemistry
+            that targets the matrix, then a measure that prevents re-attachment. Sequence matters
+            as much as the agent.</p>
+        </article>
+        <article class="card card-quiet reveal">
+          <h3>Tolerance is inducible</h3>
+          <p>Sublethal exposure can leave surviving cells with altered physiology and, in some
+            reports, a changed capacity to re-form biofilm — a reason to avoid dosing just hard
+            enough to half-work.</p>
+        </article>
+      </div>
+
+      <div class="takeaway reveal">
+        <p class="takeaway-label">Take-home</p>
+        <p class="takeaway-text">
+          Remove, then inactivate, then prevent re-attachment. No single sanitiser, enzyme or
+          plasma jet replaces that sequence — the strongest evidence available supports stacking
+          them, in that order, against a surface that has been designed not to hold onto soil in
+          the first place.
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true" class="brand-mark">
+        <circle cx="10" cy="11" r="3.2"/>
+        <circle cx="21" cy="9" r="2.2"/>
+        <circle cx="21.5" cy="20" r="3.6"/>
+        <circle cx="10.5" cy="21.5" r="2.1"/>
+        <circle cx="16" cy="15.5" r="1.5"/>
+      </svg>
+      <p>Current Approaches to the Control of Foodborne Bacterial Biofilms</p>
+    </div>
+    <p class="footer-note">
+      All citations verified against Crossref and Europe PMC records; titles, author lists,
+      journals, volumes and DOIs match the publisher metadata. Summaries reflect published
+      abstracts — numerical claims should be checked against full texts. Reference material, not
+      a substitute for primary literature or regulatory guidance.
+    </p>
+    <p class="footer-meta">Built as a lightweight static page. No trackers, no external fonts, no scripts from third parties.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg>
+</button>
+
+<script src="app.js"></script>
+</body>
+</html>
