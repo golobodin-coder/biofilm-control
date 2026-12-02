@@ -65,12 +65,13 @@ are, without running them through Jekyll first.
 **Every future change is live automatically.** Edit a file, commit, push — the public site
 updates within a minute. Nothing to rebuild, nothing to re-upload.
 
-**Custom domain: https://biofilm-control.com.** The `CNAME` file in this repository names it, so
+**Custom domain: https://biofilm.app.** The `CNAME` file in this repository names it, so
 GitHub Pages serves the site on that address once two things are in place: the domain is
 registered to the owner, and its DNS records point at GitHub Pages. The DNS records are four
 `A` records on `@` (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153) and a
-`CNAME` on `www` pointing to `golobodin-coder.github.io`. The domain stays yours for as long as
-you renew it, and the site can move to any other host later without the address changing.
+`CNAME` on `www` pointing to `golobodin-coder.github.io`. The `.app` domain is served only over
+HTTPS, which GitHub Pages provides. The domain stays yours for as long as you renew it, and the
+site can move to any other host later without the address changing.
 
 ## Longevity of the content itself
 
