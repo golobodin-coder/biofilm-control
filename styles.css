@@ -259,6 +259,57 @@ a { color: inherit; }
   margin-top: 32px;
 }
 
+/* ---------- publisher byline ---------- */
+
+.byline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: clamp(24px, 3.4vw, 32px) 0 0;
+  font-size: 13.5px;
+  letter-spacing: 0.01em;
+  color: var(--muted);
+}
+
+.byline::before {
+  content: "";
+  width: 28px;
+  height: 1px;
+  background: var(--accent);
+  opacity: 0.75;
+}
+
+.byline strong {
+  font-weight: 650;
+  letter-spacing: -0.008em;
+  color: var(--text);
+}
+
+.footer-publisher {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.footer-publisher strong {
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.footer-credit {
+  margin: 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--line-soft);
+  font-size: 0.78rem;
+  line-height: 1.62;
+  color: rgba(134, 152, 164, 0.78);
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
