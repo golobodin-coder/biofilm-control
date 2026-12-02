@@ -5,7 +5,7 @@ conventional chemistry, matrix-degrading enzymes, bacteriophages, probiotics, pr
 bacteria, quorum-sensing interference, cold plasma and plasma-activated liquids, non-thermal
 processing and anti-adhesive surface engineering — with a citation-verified reading list.
 
-Published by **Bardia Hassanloo**.
+Published by **Bardia Hassanloo** — Pharmacist from Iran, **Ankara Medipol University**.
 
 ---
 
