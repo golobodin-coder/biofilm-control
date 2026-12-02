@@ -32,11 +32,43 @@ can return to.
    `git clone https://github.com/golobodin-coder/biofilm-control.git`
 2. **A copy on your own machine** — download the repository as a ZIP from GitHub's green
    *Code* button, then double-click `index.html`. No server needed.
-3. **A public address, if you want one** — GitHub Pages can serve this repository directly. On
-   GitHub, open *Settings → Pages* and set the source to the `main` branch, root folder. A
-   private repository needs a paid GitHub plan for Pages; a public one does not.
+3. **A public address on GitHub Pages** — see *Putting it on the public internet* below. Once
+   switched on, the site lives at **https://golobodin-coder.github.io/biofilm-control/** and
+   needs nothing from this app or this phone.
 4. **A second backup elsewhere** — the three files are small enough to email to yourself or
    drop in any cloud drive. Three copies in two places is real permanence.
+
+## Putting it on the public internet
+
+GitHub Pages serves a repository directly. It is free for public repositories, needs no build
+step, and keeps working as long as GitHub does. Two steps, both on github.com:
+
+**Step 1 — make the repository public.**
+The repository is currently private. Open it, go to *Settings*, scroll to the *Danger Zone* at
+the bottom, choose *Change repository visibility → Change to public*, and confirm by typing the
+repository name. Everything in it is already public information — published papers, their
+citations, and your name as publisher — and it contains no keys, tokens or private data.
+
+**Step 2 — turn on Pages.**
+Still in *Settings*, open *Pages* in the left sidebar. Under *Build and deployment*, set
+*Source* to **Deploy from a branch**, then set *Branch* to **`main`** and the folder to
+**`/ (root)`**, and press *Save*.
+
+GitHub publishes within a minute or two, then tells you the address at the top of that same
+Pages screen. It will be:
+
+> **https://golobodin-coder.github.io/biofilm-control/**
+
+The `.nojekyll` file in this repository tells GitHub Pages to serve the files exactly as they
+are, without running them through Jekyll first.
+
+**Every future change is live automatically.** Edit a file, commit, push — the public site
+updates within a minute. Nothing to rebuild, nothing to re-upload.
+
+**If you ever want your own domain,** buy one (roughly the price of a coffee a year) and add it
+under *Settings → Pages → Custom domain*, then point a CNAME record at
+`golobodin-coder.github.io`. The domain becomes yours for as long as you renew it, and it can be
+moved from GitHub to any other host later without the address changing.
 
 ## Longevity of the content itself
 
